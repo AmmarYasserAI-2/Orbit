@@ -1,26 +1,34 @@
-# ORBIT Team Website
 
-A simple, cinematic one-page website for Team ORBIT.
+# ORBIT
 
-## Included
-- Your supplied ORBIT logo
-- Responsive design for desktop and mobile
-- Animated orbital rings and stars
-- Scroll reveal animations
-- Mouse-follow glow
-- Mouse parallax
-- About / Work / Team / Contact sections
-- No framework required
+Think beyond the horizon.
 
-## How to use
-1. Open `index.html` in a browser.
-2. Replace the placeholder project names/descriptions.
-3. Replace the placeholder team members and roles.
-4. Change `hello@orbit.team` to your real contact email.
-5. If you want to publish it, upload the whole folder to GitHub Pages, Netlify, Vercel, or your hosting provider.
+ORBIT is a long-term scientific research team focused on exploration at the intersection of artificial intelligence, engineering, and scientific discovery.
 
-## Main files
-- `index.html` — page content
-- `style.css` — design and animations
-- `script.js` — interactive animations
-- `assets/orbit-logo.jpg` — your logo
+## About
+
+Research is at ORBIT's core. We bring together scientific and technical skills to investigate meaningful problems, develop ideas, and create solutions. Projects and competitions are ways to apply and validate that work, not the reason ORBIT exists.
+
+## Research
+
+- Research-first: investigation, experimentation, and scientific development.
+- Active work: experimentation, analysis, engineering, and AI.
+- Long-term goals include publishing original research papers.
+
+## Team
+
+- Ammar Yasser — Machine Learning & AI Engineer
+- Basel Mohamed — Research / Scientific & Technical Team Member
+
+## Selected challenges
+
+- ISEF — Science & Engineering
+- EISTF — Science & Technology
+- NASA Space Apps — Global Space Innovation
+
+## Contact
+
+Email: ammar.batea@outlook.com
+
+© 2026 ORBIT Scientific Team.
+
